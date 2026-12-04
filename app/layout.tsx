@@ -4,6 +4,7 @@ import Script from "next/script";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import AdsterraGlobalAds from "@/components/AdsterraGlobalAds";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -157,6 +158,7 @@ export default function RootLayout({
           {children}
         </main>
         <Footer />
+              <AdsterraGlobalAds />
       </body>
     </html>
   );

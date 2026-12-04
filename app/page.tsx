@@ -5,6 +5,7 @@ import { Star, Film, Compass, Dna, Play, Info, ArrowUpRight, Tv, Globe2, Sparkle
 import SearchBar from "@/components/SearchBar";
 import SponsoredSpotlight from "@/components/SponsoredSpotlight";
 import MediaGridSection from "@/components/MediaGridSection";
+import AdsterraNativeBanner from "@/components/AdsterraNativeBanner";
 
 export const revalidate = 3600;
 
@@ -324,6 +325,7 @@ export default async function HomePage() {
         </section>
               <ExploreIntentGrid />
       </div>
+          <AdsterraNativeBanner />
     </main>
   );
 }
